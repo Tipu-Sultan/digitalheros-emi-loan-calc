@@ -1,0 +1,127 @@
+.creditBar {
+  background: var(--ink);
+}
+
+.creditInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.55rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.developer {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.developerName {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.developerEmail {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #b9c4b2;
+  transition: color 150ms ease;
+}
+
+.developerEmail:hover {
+  color: #ffffff;
+}
+
+.heroesButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--accent);
+  color: #1a1304;
+  font-weight: 600;
+  font-size: 0.78rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  transition: background-color 150ms ease;
+  white-space: nowrap;
+}
+
+.heroesButton:hover {
+  background: #ddb15c;
+}
+
+.mainBar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.mainInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.brand svg {
+  color: var(--primary);
+}
+
+.navLink {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  padding: 0.35rem 0;
+  border-bottom: 2px solid transparent;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.navLink:hover {
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+@media (max-width: 640px) {
+  .creditInner {
+    padding: 0.6rem 1.1rem;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .developer {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .heroesButton {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .mainInner {
+    padding: 0.8rem 1.1rem;
+  }
+}

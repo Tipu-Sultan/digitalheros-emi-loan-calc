@@ -1,0 +1,135 @@
+.footer {
+  margin-top: auto;
+  background: var(--ink);
+  color: #cfd8c9;
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2.75rem 1.5rem 1.75rem;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.brandBlock {
+  max-width: 320px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #ffffff;
+}
+
+.brand svg {
+  color: #6fcf9c;
+}
+
+.tagline {
+  margin-top: 0.65rem;
+  font-size: 0.875rem;
+  color: #aebba6;
+  line-height: 1.55;
+}
+
+.navHeading {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #8a9683;
+  margin-bottom: 0.75rem;
+}
+
+.developerName {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.developerEmail {
+  margin-top: 0.4rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #cfd8c9;
+  transition: color 150ms ease;
+}
+
+.developerEmail:hover {
+  color: #ffffff;
+}
+
+.linksBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.footerLink {
+  font-size: 0.875rem;
+  color: #cfd8c9;
+  margin-bottom: 0.55rem;
+  transition: color 150ms ease;
+}
+
+.footerLink:hover {
+  color: #ffffff;
+}
+
+.bottom {
+  padding-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.copy {
+  font-size: 0.8rem;
+  color: #8a9683;
+}
+
+.heroesButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--accent);
+  color: #1a1304;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.65rem 1.1rem;
+  border-radius: var(--radius-sm);
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.heroesButton:hover {
+  background: #ddb15c;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 760px) {
+  .top {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .bottom {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+}
